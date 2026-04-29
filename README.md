@@ -10,7 +10,7 @@ A native Android app for browsing and saving community posts — built with **Je
 
 | Feed                           | Saved                           | Post Detail                        |
 |--------------------------------|---------------------------------|------------------------------------|
-| ![Feed](screenshots/feed.png)I | ![Saved](screenshots/saved.png) | ![Detail](screenshots/details.png) |
+| ![Feed](screenshots/feed.png) | ![Saved](screenshots/saved.png) | ![Detail](screenshots/details.png) |
     
 ---
 
