@@ -8,10 +8,10 @@ A native Android app for browsing and saving community posts — built with **Je
 
 ## 📱 Screenshots
 
-| Feed | Saved | Post Detail |
-|------|-------|-------------|
-| Browse posts fetched from API | View your bookmarked posts | Full post with Save/Unsave |
-
+| Feed                           | Saved                           | Post Detail                        |
+|--------------------------------|---------------------------------|------------------------------------|
+| ![Feed](screenshots/feed.png)I | ![Saved](screenshots/saved.png) | ![Detail](screenshots/details.png) |
+    
 ---
 
 ## ✨ Features
